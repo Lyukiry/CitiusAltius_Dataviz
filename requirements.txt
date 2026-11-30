@@ -1,0 +1,6 @@
+# Tested on Ubuntu with Python 3.13 (Python 3.10+ ; Ubuntu 24.04 ships 3.12)
+streamlit>=1.67      # st.navigation, metric delta_arrow, width="stretch"
+pandas>=2.2
+numpy>=1.26
+plotly>=6.0          # px.scatter_map (MapLibre maps)
+pycountry>=24.6      # only used by src/prepare_data.py to match French country names to ISO codes
