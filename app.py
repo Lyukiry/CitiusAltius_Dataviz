@@ -76,5 +76,7 @@ with st.sidebar:
 # ---------------------------------------------------------------- pages
 pages = [
     st.Page("src/pages/overview.py", title=t("p_overview"), icon="🏠", default=True),
+    st.Page("src/pages/benchmark.py", title=t("p_benchmark"), icon="🌍"),
+
 ]
 st.navigation(pages).run()
