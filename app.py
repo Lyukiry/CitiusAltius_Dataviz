@@ -79,6 +79,9 @@ pages = [
     st.Page("src/pages/benchmark.py", title=t("p_benchmark"), icon="🌍"),
     st.Page("src/pages/disciplines.py", title=t("p_disciplines"), icon="🏟️"),
     st.Page("src/pages/profiles.py", title=t("p_profiles"), icon="🧍"),
+    st.Page("src/pages/venues.py", title=t("p_venues"), icon="🗺️"),
+    st.Page("src/pages/quality.py", title=t("p_quality"), icon="🧹"),
+    st.Page("src/pages/decision.py", title=t("p_decision"), icon="🎯"),
 
 ]
 st.navigation(pages).run()
