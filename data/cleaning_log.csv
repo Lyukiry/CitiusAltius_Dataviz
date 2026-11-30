@@ -1,0 +1,14 @@
+step,rows_affected,decision
+Load raw file,11110,"20 columns read (sep=';', UTF-8 with BOM)"
+Duplicates check,0,No duplicated IOC profile URL and no duplicated name+birth date+country: nothing removed
+Stray quotes in names,1,"Removed quote characters (e.g. """"""671"""""" -> 671, a breaker’s stage name)"
+Inconsistent role labels,10,'Athlète remplaçant' / 'Athlète Remplaçant' merged into one category: reserve
+Two-digit birth years,19,Years read in the future (e.g. 2055) corrected to the 1900s (e.g. 1955)
+Age consistency,1936,"Source age is 1 year higher for these athletes: it matches the age around end of Sept. 2024 (after the Games, probably the extraction date). I use my own age at the opening ceremony (26/07/2024) so the definition is the same for everyone"
+Age outliers (<15 or >55),36,"Kept: youngest are skateboarders (11-14), oldest are equestrian riders (up to 69). Real values"
+Missing heights,6033,"Height is only given in 14 disciplines (≈100% there, 0% elsewhere). Not imputed: height is only analysed inside these disciplines"
+Athletes with 0 competition day,346,"Mostly reserves, plus some entered athletes who did not start. Flagged with 'competed'; excluded by default from rates (otherwise reserves lower the medal rate)"
+Venue = 'multisite' (no coordinates),1369,Team sports played in several stadiums. Kept in all analyses but cannot be placed on the venue map
+Medal unit,2253,Medals are counted PER ATHLETE: a football gold = ~18 medals here. This is NOT the official medal table. The main unit of the dashboard is therefore the medallist (athlete with ≥1 medal)
+Country codes (ISO-3),10179,"All countries matched to an ISO code, except the Refugee team and the Individual Neutral Athletes (AIN), which are not territories. They stay in tables but not on the world map"
+Save,11110,Clean file written: athletes_clean.csv (28 columns)
