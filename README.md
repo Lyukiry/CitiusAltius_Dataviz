@@ -3,7 +3,7 @@
 ## Paris 2024 – Did France make the most of hosting the Games?
 
 **BDML3 – Individual project · Data Visualization, Data Storytelling & Business Intelligence**
-Author: `<FIRST NAME LAST NAME>` – Student n° `<NUMBER>`
+Author: `<!lucie Le Saux>` – Student n° `<20232282>`
 
 An interactive Streamlit dashboard (French / English) that helps France's sports
 authorities prepare **Los Angeles 2028** by asking a simple question about Paris 2024:
@@ -82,10 +82,11 @@ athletics). It is an indicator **I built**: descriptive, not causal, based on th
 | 🌍 Countries & benchmark | Focus vs benchmark vs average nation table (actual / benchmark / difference / %), actual-vs-expected scatter, PI ranking (top/bottom N), world choropleth, searchable scorecard + CSV |
 | 🏟️ Disciplines & drill-down | France gap vs expected by discipline, treemap discipline → nation, drill-down discipline → nation → athletes + CSV |
 | 🧍 Athlete profiles | Age of medallists vs others, age distributions, gender balance, height (where available) |
-| 🗺️ Venues & calendar | Venue map, athletes in competition per day (world + focus country) |
+| 🗺️ Venues & calendar | Venue map, athletes in competition per day (world + focus country) | 
 | 🧹 Data quality | Missing values, cleaning log, definitions, downloads |
 | 🎯 Decision Support / Recommendations | 3 insights, 2 recommendations, what-if simulation, 1 limitation |
 
+**Warnig the map may not work**
 **Global filters (sidebar):** focus country, gender, disciplines, age range, "only athletes who competed", reset.
 **⚙️ Settings:** language switch **Français / English** (all texts, country and discipline names, number formats).
 
